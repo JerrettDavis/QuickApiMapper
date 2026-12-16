@@ -37,6 +37,7 @@
   <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" />
   <PackageReference Include="OpenTelemetry.Extensions.Hosting" />
   <PackageReference Include="RabbitMQ.Client" />
+  <PackageReference Include="System.Text.Json" />
   </ItemGroup>
 
 </Project>
