@@ -28,7 +28,7 @@
     <PackageVersion Include="Scrutor" Version="7.0.0" />
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageVersion Include="System.Text.Json" Version="11.0.1" />
-    <PackageVersion Include="PatternKit.Core" Version="0.147.43" />
+    <PackageVersion Include="PatternKit.Core" Version="0.147.44" />
     <!-- gRPC Packages -->
     <PackageVersion Include="Grpc.AspNetCore" Version="2.85.0" />
     <PackageVersion Include="Grpc.AspNetCore.Server.Reflection" Version="2.85.0" />
@@ -71,8 +71,8 @@
     <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.Redis" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.RabbitMQ" Version="17.0.2" />
-    <PackageVersion Include="MessagePack" Version="4.1.1" />
-    <PackageVersion Include="MessagePack.Annotations" Version="4.1.1" />
+    <PackageVersion Include="MessagePack" Version="4.1.2" />
+    <PackageVersion Include="MessagePack.Annotations" Version="4.1.2" />
     <!-- Test Packages -->
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
@@ -82,14 +82,14 @@
     <PackageVersion Include="NUnit3TestAdapter" Version="6.4.0" />
     <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
     <PackageVersion Include="Testcontainers.RabbitMq" Version="4.17.0" />
-    <PackageVersion Include="FluentAssertions" Version="8.12.0" />
+    <PackageVersion Include="FluentAssertions" Version="8.12.1" />
     <PackageVersion Include="FluentValidation" Version="12.2.0" />
     <PackageVersion Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
     <!-- Authentication Packages -->
     <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="$(MicrosoftPackageVersion)" />
     <!-- Web Packages -->
     <PackageVersion Include="Scalar.AspNetCore" Version="3.6.0" />
-    <PackageVersion Include="MudBlazor" Version="9.16.0" />
+    <PackageVersion Include="MudBlazor" Version="9.17.0" />
     <!-- SOAP Packages -->
     <PackageVersion Include="SoapCore" Version="1.2.1.18" />
   </ItemGroup>
